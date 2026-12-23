@@ -1,0 +1,132 @@
+{
+  "generatedAt": "2026-12-23T11:38:46.359Z",
+  "pipelineVersion": "1.0.0",
+  "directory": "public/textures",
+  "count": 9,
+  "totalBytes": 3094681,
+  "assets": [
+    {
+      "file": "earth1.jpg",
+      "url": "/textures/earth1.jpg",
+      "format": "jpeg",
+      "bytes": 53295,
+      "width": 294,
+      "height": 147,
+      "aspectRatio": 2,
+      "validMagic": true,
+      "colorSpace": "srgb",
+      "classification": "BUNDLED",
+      "warnings": [
+        "LOW_RESOLUTION_BELOW_512PX"
+      ]
+    },
+    {
+      "file": "jupitermap.jpg",
+      "url": "/textures/jupitermap.jpg",
+      "format": "jpeg",
+      "bytes": 406721,
+      "width": 1024,
+      "height": 512,
+      "aspectRatio": 2,
+      "validMagic": true,
+      "colorSpace": "srgb",
+      "classification": "BUNDLED",
+      "warnings": []
+    },
+    {
+      "file": "marsmap1k.jpg",
+      "url": "/textures/marsmap1k.jpg",
+      "format": "jpeg",
+      "bytes": 459153,
+      "width": 1000,
+      "height": 500,
+      "aspectRatio": 2,
+      "validMagic": true,
+      "colorSpace": "srgb",
+      "classification": "BUNDLED",
+      "warnings": []
+    },
+    {
+      "file": "mercurymap.jpg",
+      "url": "/textures/mercurymap.jpg",
+      "format": "jpeg",
+      "bytes": 726307,
+      "width": 1024,
+      "height": 512,
+      "aspectRatio": 2,
+      "validMagic": true,
+      "colorSpace": "srgb",
+      "classification": "BUNDLED",
+      "warnings": []
+    },
+    {
+      "file": "neptunemap.jpg",
+      "url": "/textures/neptunemap.jpg",
+      "format": "jpeg",
+      "bytes": 48069,
+      "width": 1024,
+      "height": 512,
+      "aspectRatio": 2,
+      "validMagic": true,
+      "colorSpace": "srgb",
+      "classification": "BUNDLED",
+      "warnings": []
+    },
+    {
+      "file": "plutomap1k.jpg",
+      "url": "/textures/plutomap1k.jpg",
+      "format": "jpeg",
+      "bytes": 325111,
+      "width": 1000,
+      "height": 500,
+      "aspectRatio": 2,
+      "validMagic": true,
+      "colorSpace": "srgb",
+      "classification": "BUNDLED",
+      "warnings": []
+    },
+    {
+      "file": "saturn_prime.jpg",
+      "url": "/textures/saturn_prime.jpg",
+      "format": "jpeg",
+      "bytes": 378840,
+      "width": 1312,
+      "height": 609,
+      "aspectRatio": 2.15,
+      "validMagic": true,
+      "colorSpace": "srgb",
+      "classification": "BUNDLED",
+      "warnings": [
+        "ASPECT_RATIO_2.15_EXPECTED_2_00"
+      ]
+    },
+    {
+      "file": "uranusmap.jpg",
+      "url": "/textures/uranusmap.jpg",
+      "format": "jpeg",
+      "bytes": 8942,
+      "width": 1024,
+      "height": 512,
+      "aspectRatio": 2,
+      "validMagic": true,
+      "colorSpace": "srgb",
+      "classification": "BUNDLED",
+      "warnings": [
+        "POSSIBLE_STUB_OR_FLAT_FILE"
+      ]
+    },
+    {
+      "file": "venusmap.jpg",
+      "url": "/textures/venusmap.jpg",
+      "format": "jpeg",
+      "bytes": 688243,
+      "width": 1024,
+      "height": 512,
+      "aspectRatio": 2,
+      "validMagic": true,
+      "colorSpace": "srgb",
+      "classification": "BUNDLED",
+      "warnings": []
+    }
+  ]
+}
